@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: kepler-qnn-backend
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /health
+    envVars:
+      - key: API_KEY
+        sync: false
